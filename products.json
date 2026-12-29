@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-26",
+  "products": [
+    {
+      "id": "com.dxcar.launcher",
+      "iconKey": "dxcar",
+      "url": "https://play.google.com/store/apps/details?id=com.dxcar.launcher",
+      "titles": {
+        "en": "DX-Car Launcher",
+        "zh-TW": "DX-Car Launcher 車機平板啟動器",
+        "zh-HK": "DX-Car Launcher 車機平板啟動器",
+        "zh-CN": "DX-Car Launcher 车机平板启动器",
+        "ja": "DX-Car Launcher",
+        "ko": "DX-Car Launcher",
+        "es": "DX-Car Launcher",
+        "pt-BR": "DX-Car Launcher",
+        "de": "DX-Car Launcher",
+        "fr": "DX-Car Launcher"
+      },
+      "taglines": {
+        "en": "Car launcher for tablets & AI Box",
+        "zh-TW": "平板與車機專用橫向啟動器",
+        "zh-HK": "平板與車機專用橫向啟動器",
+        "zh-CN": "平板与车机专用横向启动器",
+        "ja": "車載タブレット向けランチャー",
+        "ko": "태블릿·차량용 가로 런처",
+        "es": "Lanzador para tablets y auto",
+        "pt-BR": "Launcher para tablet e carro",
+        "de": "Auto-Launcher für Tablets",
+        "fr": "Lanceur auto pour tablettes"
+      }
+    },
+    {
+      "id": "com.clearscroll.translate",
+      "iconKey": "clearscroll",
+      "url": "https://play.google.com/store/apps/details?id=com.clearscroll.translate",
+      "titles": {
+        "en": "ClearScroll Translate",
+        "zh-TW": "穿透譯 ClearScroll",
+        "zh-HK": "穿透譯 ClearScroll",
+        "zh-CN": "穿透译 ClearScroll",
+        "ja": "ClearScroll 翻訳",
+        "ko": "ClearScroll 번역",
+        "es": "ClearScroll Traductor",
+        "pt-BR": "ClearScroll Tradutor",
+        "de": "ClearScroll Übersetzer",
+        "fr": "ClearScroll Traduction"
+      },
+      "taglines": {
+        "en": "Scroll & translate while using apps",
+        "zh-TW": "捲動翻譯、邊操作邊翻譯",
+        "zh-HK": "捲動翻譯、邊操作邊翻譯",
+        "zh-CN": "滚动翻译、边操作边翻译",
+        "ja": "操作しながら画面をスクロール翻訳",
+        "ko": "스크롤하며 바로 화면 번역",
+        "es": "Traduce al desplazarte sin pausa",
+        "pt-BR": "Traduza ao rolar sem pausar",
+        "de": "Übersetzen beim Scrollen",
+        "fr": "Traduire en faisant défiler"
+      }
+    },
+    {
+      "id": "com.dx9901mk5.filemanager",
+      "iconKey": "filemanager",
+      "url": "https://play.google.com/store/apps/details?id=com.dx9901mk5.filemanager",
+      "titles": {
+        "en": "DX File Manager",
+        "zh-TW": "DX檔案管理器",
+        "zh-HK": "DX檔案管理器",
+        "zh-CN": "DX文件管理器",
+        "ja": "DX ファイルマネージャー",
+        "ko": "DX 파일 관리자",
+        "es": "DX Gestor de Archivos",
+        "pt-BR": "DX Gerenciador de Arquivos",
+        "de": "DX Dateimanager",
+        "fr": "DX Gestionnaire de fichiers"
+      },
+      "taglines": {
+        "en": "Multi-window, dual-pane & SMB",
+        "zh-TW": "多開小視窗、雙欄拖放與 SMB",
+        "zh-HK": "多開小視窗、雙欄拖放與 SMB",
+        "zh-CN": "多开小窗、双栏拖放与 SMB",
+        "ja": "2画面ドラッグ＆SMB対応",
+        "ko": "다중 창·분할 드래그·SMB 지원",
+        "es": "Doble panel, ventanas y SMB",
+        "pt-BR": "Painel duplo, janelas e SMB",
+        "de": "Doppelfenster, Drag & Drop, SMB",
+        "fr": "Double volet, fenêtres et SMB"
+      }
+    },
+    {
+      "id": "com.fanrecent.switcher",
+      "iconKey": "fanrecent",
+      "url": "https://play.google.com/store/apps/details?id=com.fanrecent.switcher",
+      "titles": {
+        "en": "DX Fan Switcher",
+        "zh-TW": "DX扇形多工",
+        "zh-HK": "DX扇形多工",
+        "zh-CN": "DX扇形多任务",
+        "ja": "DX 扇形スイッチャー",
+        "ko": "DX 부채꼴 전환기",
+        "es": "DX Selector en Abanico",
+        "pt-BR": "DX Alternador em Leque",
+        "de": "DX Fächer-Umschalter",
+        "fr": "DX Sélecteur en éventail"
+      },
+      "taglines": {
+        "en": "One-hand edge gesture app switcher",
+        "zh-TW": "單手手勢、懸浮球切換 App",
+        "zh-HK": "單手手勢、懸浮球切換 App",
+        "zh-CN": "单手手势、悬浮球切换应用",
+        "ja": "片手エッジ操作でアプリ切替",
+        "ko": "한 손 제스처로 빠른 앱 전환",
+        "es": "Cambia de app con una mano",
+        "pt-BR": "Troque apps com uma mão",
+        "de": "Einhand-App-Wechsel per Geste",
+        "fr": "Changer d'app à une main"
+      }
+    },
+    {
+      "id": "com.dx9901mk5.pixelvoiceime",
+      "iconKey": "dxvoice",
+      "url": "https://play.google.com/store/apps/details?id=com.dx9901mk5.pixelvoiceime",
+      "titles": {
+        "en": "DxVoice Typing",
+        "zh-TW": "DxVoice 語音輸入",
+        "zh-HK": "DxVoice 語音輸入",
+        "zh-CN": "DxVoice 语音输入",
+        "ja": "DxVoice 音声入力",
+        "ko": "DxVoice 음성 입력",
+        "es": "DxVoice Dictado",
+        "pt-BR": "DxVoice Ditado",
+        "de": "DxVoice Spracheingabe",
+        "fr": "DxVoice Saisie vocale"
+      },
+      "taglines": {
+        "en": "Live voice typing & auto punctuation",
+        "zh-TW": "即時出字、自動標點與自動切回",
+        "zh-HK": "即時出字、自動標點與自動切回",
+        "zh-CN": "实时出字、自动标点与自动切回",
+        "ja": "即時文字化・自動句読点入力",
+        "ko": "실시간 음성 입력·자동 문장부호",
+        "es": "Dictado en vivo y puntuación auto",
+        "pt-BR": "Voz ao vivo e pontuação auto",
+        "de": "Live-Diktat & Satzzeichen",
+        "fr": "Dictée en direct et ponctuation"
+      }
+    },
+    {
+      "id": "com.dx9901mk5.callmusicguard",
+      "iconKey": "callmusicguard",
+      "url": "https://play.google.com/store/apps/details?id=com.dx9901mk5.callmusicguard",
+      "titles": {
+        "en": "CallMusicGuard",
+        "zh-TW": "CallMusicGuard",
+        "zh-HK": "CallMusicGuard",
+        "zh-CN": "CallMusicGuard",
+        "ja": "CallMusicGuard",
+        "ko": "CallMusicGuard",
+        "es": "CallMusicGuard",
+        "pt-BR": "CallMusicGuard",
+        "de": "CallMusicGuard",
+        "fr": "CallMusicGuard"
+      },
+      "taglines": {
+        "en": "Auto-pause music on incoming calls",
+        "zh-TW": "來電時自動暫停音樂播放",
+        "zh-HK": "來電時自動暫停音樂播放",
+        "zh-CN": "来电时自动暂停音乐播放",
+        "ja": "着信時に音楽を自動で一時停止",
+        "ko": "통화 수신 시 음악 자동 일시정지",
+        "es": "Pausa la música al recibir llamadas",
+        "pt-BR": "Pausa música ao receber chamadas",
+        "de": "Musik bei Anrufen pausieren",
+        "fr": "Pause musique lors d'un appel"
+      }
+    },
+    {
+      "id": "com.dx.calendar",
+      "iconKey": "calendar",
+      "url": "https://play.google.com/store/apps/details?id=com.dx.calendar",
+      "titles": {
+        "en": "DX Calendar",
+        "zh-TW": "DX日曆",
+        "zh-HK": "DX日曆",
+        "zh-CN": "DX日历",
+        "ja": "DX カレンダー",
+        "ko": "DX 캘린더",
+        "es": "DX Calendario",
+        "pt-BR": "DX Calendário",
+        "de": "DX Kalender",
+        "fr": "DX Calendrier"
+      },
+      "taglines": {
+        "en": "Shift calendar, alarms & week widget",
+        "zh-TW": "排班行事曆、連續鬧鐘與週曆",
+        "zh-HK": "排班行事曆、連續鬧鐘與週曆",
+        "zh-CN": "排班日历、连续闹钟与周历小组件",
+        "ja": "シフト管理・連続アラーム・週表示",
+        "ko": "교대근무 달력·연속 알람·위젯",
+        "es": "Turnos, alarmas y widget semanal",
+        "pt-BR": "Escalas, alarmes e widget semanal",
+        "de": "Schichtkalender, Wecker & Widget",
+        "fr": "Planning, alarmes et widget"
+      }
+    }
+  ]
+}
