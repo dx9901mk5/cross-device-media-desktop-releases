@@ -12,7 +12,7 @@
   - *註：手機版尚未公開，目前可在登入同一帳號的多台電腦間互控。*
 - **Windows 原生媒體與音量整合**：支援 Windows SMTC 媒體工作階段、WASAPI 系統總音量控制，以及音樂程式白名單篩選。
 - **系統匣常駐與自動啟動**：關閉視窗預設縮至右下角系統匣背景執行（右鍵可快速控制播放或結束），並可選擇是否於登入 Windows 時自動啟動。
-- **10 種語言介面與字體縮放**：程式介面與系統顯示名稱依 Windows 顯示語言自動對應（支援繁體中文（台灣／香港）、簡體中文、英文、日文、韓文、西班牙文、葡萄牙文、德文、法文），內建 4 段字體大小。
+- **17 種語言介面與字體縮放**：程式介面與系統顯示名稱依 Windows 顯示語言自動對應（支援繁體中文（台灣／香港）、簡體中文、英文、日文、韓文、西班牙文、葡萄牙文、德文、法文、俄文、印地文、印尼文、越南文、泰文、義大利文、土耳其文、阿拉伯文），內建 4 段字體大小。
 - **簽章自動檢查更新**：偵測新版時顯示更新說明，經您同意後驗證簽章再安裝。
 
 ## 系統需求
@@ -56,7 +56,7 @@ This repository hosts official public installers, signed updater metadata (`late
   - *Note: The mobile companion app is not yet publicly released; you can currently control playback across multiple PCs signed in to the same Google account.*
 - **Native Windows Integration**: Uses Windows SMTC for media sessions and WASAPI for system master volume, with optional per-app whitelist filtering.
 - **System Tray & Optional Autostart**: Closing the window minimizes to the system tray so remote control remains active; right-click the tray icon for quick playback controls or Quit, and optionally enable launch at login (current user only).
-- **10 Languages & Adjustable Font Size**: Interface and app display name follow your Windows display language (English, Traditional Chinese for Taiwan and Hong Kong, Simplified Chinese, Japanese, Korean, Spanish, Brazilian Portuguese, German, French) with 4 font scale levels.
+- **17 Languages & Adjustable Font Size**: Interface and app display name follow your Windows display language (English, Traditional Chinese for Taiwan and Hong Kong, Simplified Chinese, Japanese, Korean, Spanish, Brazilian Portuguese, German, French, Russian, Hindi, Indonesian, Vietnamese, Thai, Italian, Turkish, Arabic) with 4 font scale levels.
 - **Signed Update Checks**: Displays release notes for your approval and verifies the download signature before installing.
 
 ## System Requirements
