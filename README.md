@@ -9,7 +9,7 @@
 ## 主要功能
 
 - **多電腦跨裝置媒體互控**：透過同區網 Wi-Fi 或 Tailscale，在登入同一個 Google 帳號的多台電腦之間即時檢視播放曲目、封面與進度，並控制播放／暫停、切歌、拖曳進度與系統音量。
-  - *註：手機版尚未公開，目前可在登入同一帳號的多台電腦間互控。*
+  - 手機版（Android 手機、平板與 Wear OS 手錶）已在 Google Play 上架：[跨裝置媒體播放（含WearOS）](https://play.google.com/store/apps/details?id=com.dx.wearmedialike)。登入同一個 Google 帳號即可與電腦互相探索及控制。
 - **Windows 原生媒體與音量整合**：支援 Windows SMTC 媒體工作階段、WASAPI 系統總音量控制，以及音樂程式白名單篩選。
 - **系統匣常駐與自動啟動**：關閉視窗預設縮至右下角系統匣背景執行（右鍵可快速控制播放或結束），並可選擇是否於登入 Windows 時自動啟動。
 - **17 種語言介面與字體縮放**：程式介面與系統顯示名稱依 Windows 顯示語言自動對應（支援繁體中文（台灣／香港）、簡體中文、英文、日文、韓文、西班牙文、葡萄牙文、德文、法文、俄文、印地文、印尼文、越南文、泰文、義大利文、土耳其文、阿拉伯文），內建 4 段字體大小。
@@ -53,7 +53,7 @@ This repository hosts official public installers, signed updater metadata (`late
 ## Key Features
 
 - **Multi-PC Cross-Device Media Control**: View track metadata, artwork, and timeline progress, and control playback, track switching, seeking, and system master volume across multiple computers signed in to the same Google account over LAN Wi-Fi or Tailscale.
-  - *Note: The mobile companion app is not yet publicly released; you can currently control playback across multiple PCs signed in to the same Google account.*
+  - The mobile app (Android phones, tablets, and Wear OS watches) is now available on Google Play: [Cross-Device Media (WearOS)](https://play.google.com/store/apps/details?id=com.dx.wearmedialike). Sign in with the same Google account so your devices can find and control each other.
 - **Native Windows Integration**: Uses Windows SMTC for media sessions and WASAPI for system master volume, with optional per-app whitelist filtering.
 - **System Tray & Optional Autostart**: Closing the window minimizes to the system tray so remote control remains active; right-click the tray icon for quick playback controls or Quit, and optionally enable launch at login (current user only).
 - **17 Languages & Adjustable Font Size**: Interface and app display name follow your Windows display language (English, Traditional Chinese for Taiwan and Hong Kong, Simplified Chinese, Japanese, Korean, Spanish, Brazilian Portuguese, German, French, Russian, Hindi, Indonesian, Vietnamese, Thai, Italian, Turkish, Arabic) with 4 font scale levels.
