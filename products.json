@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-31",
   "products": [
     {
       "id": "com.dxcar.launcher",
@@ -16,7 +16,15 @@
         "es": "DX-Car Launcher",
         "pt-BR": "DX-Car Launcher",
         "de": "DX-Car Launcher",
-        "fr": "DX-Car Launcher"
+        "fr": "DX-Car Launcher",
+        "ru": "DX-Car Launcher",
+        "hi": "DX-Car Launcher",
+        "id": "DX-Car Launcher",
+        "vi": "DX-Car Launcher",
+        "th": "DX-Car Launcher",
+        "it": "DX-Car Launcher",
+        "tr": "DX-Car Launcher",
+        "ar": "DX-Car Launcher"
       },
       "taglines": {
         "en": "Car launcher for tablets & AI Box",
@@ -28,7 +36,15 @@
         "es": "Lanzador para tablets y auto",
         "pt-BR": "Launcher para tablet e carro",
         "de": "Auto-Launcher für Tablets",
-        "fr": "Lanceur auto pour tablettes"
+        "fr": "Lanceur auto pour tablettes",
+        "ru": "Автолаунчер для планшетов и AI Box",
+        "hi": "टैबलेट और AI Box के लिए कार लॉन्चर",
+        "id": "Peluncur mobil untuk tablet & AI Box",
+        "vi": "Trình khởi chạy ô tô cho máy tính bảng",
+        "th": "ตัวเปิดหน้าจอรถยนต์สำหรับแท็บเล็ต",
+        "it": "Launcher auto per tablet e AI Box",
+        "tr": "Tablet ve AI Box için araç başlatıcı",
+        "ar": "مشغّل سيارة للأجهزة اللوحية و AI Box"
       }
     },
     {
@@ -45,7 +61,15 @@
         "es": "ClearScroll Traductor",
         "pt-BR": "ClearScroll Tradutor",
         "de": "ClearScroll Übersetzer",
-        "fr": "ClearScroll Traduction"
+        "fr": "ClearScroll Traduction",
+        "ru": "ClearScroll Переводчик",
+        "hi": "ClearScroll अनुवाद",
+        "id": "ClearScroll Terjemah",
+        "vi": "ClearScroll Dịch màn hình",
+        "th": "ClearScroll แปลภาษา",
+        "it": "ClearScroll Traduttore",
+        "tr": "ClearScroll Çeviri",
+        "ar": "ClearScroll للترجمة"
       },
       "taglines": {
         "en": "Scroll & translate while using apps",
@@ -57,7 +81,15 @@
         "es": "Traduce al desplazarte sin pausa",
         "pt-BR": "Traduza ao rolar sem pausar",
         "de": "Übersetzen beim Scrollen",
-        "fr": "Traduire en faisant défiler"
+        "fr": "Traduire en faisant défiler",
+        "ru": "Перевод при прокрутке поверх приложений",
+        "hi": "ऐप चलाते हुए स्क्रॉल कर अनुवाद करें",
+        "id": "Gulir & terjemahkan saat pakai aplikasi",
+        "vi": "Cuộn và dịch ngay khi đang dùng ứng dụng",
+        "th": "เลื่อนและแปลภาษาขณะใช้งานแอป",
+        "it": "Scorri e traduci mentre usi le app",
+        "tr": "Uygulama kullanırken kaydırıp çevirin",
+        "ar": "مرّر وترجم أثناء استخدام التطبيقات"
       }
     },
     {
@@ -74,7 +106,15 @@
         "es": "DX Gestor de Archivos",
         "pt-BR": "DX Gerenciador de Arquivos",
         "de": "DX Dateimanager",
-        "fr": "DX Gestionnaire de fichiers"
+        "fr": "DX Gestionnaire de fichiers",
+        "ru": "DX Файловый менеджер",
+        "hi": "DX फ़ाइल प्रबंधक",
+        "id": "DX Pengelola File",
+        "vi": "DX Quản lý Tệp",
+        "th": "DX ตัวจัดการไฟล์",
+        "it": "DX Gestore File",
+        "tr": "DX Dosya Yöneticisi",
+        "ar": "مدير ملفات DX"
       },
       "taglines": {
         "en": "Multi-window, dual-pane & SMB",
@@ -86,7 +126,15 @@
         "es": "Doble panel, ventanas y SMB",
         "pt-BR": "Painel duplo, janelas e SMB",
         "de": "Doppelfenster, Drag & Drop, SMB",
-        "fr": "Double volet, fenêtres et SMB"
+        "fr": "Double volet, fenêtres et SMB",
+        "ru": "Две панели, окна и доступ по SMB",
+        "hi": "मल्टी-विंडो, डुअल-पेन और SMB",
+        "id": "Multi-jendela, panel ganda & SMB",
+        "vi": "Đa cửa sổ, hai khung và hỗ trợ SMB",
+        "th": "หลายหน้าต่าง สองคอลัมน์ และ SMB",
+        "it": "Multi-finestra, doppio pannello e SMB",
+        "tr": "Çoklu pencere, çift panel ve SMB",
+        "ar": "نوافذ متعددة ولوحتان ودعم SMB"
       }
     },
     {
@@ -103,7 +151,15 @@
         "es": "DX Selector en Abanico",
         "pt-BR": "DX Alternador em Leque",
         "de": "DX Fächer-Umschalter",
-        "fr": "DX Sélecteur en éventail"
+        "fr": "DX Sélecteur en éventail",
+        "ru": "DX Веерный переключатель",
+        "hi": "DX फ़ैन स्विचर",
+        "id": "DX Pengalih Kipas",
+        "vi": "DX Chuyển ứng dụng hình quạt",
+        "th": "DX สลับแอปแบบพัด",
+        "it": "DX Selettore a Ventaglio",
+        "tr": "DX Yelpaze Değiştirici",
+        "ar": "مبدّل DX المروحي"
       },
       "taglines": {
         "en": "One-hand edge gesture app switcher",
@@ -115,7 +171,15 @@
         "es": "Cambia de app con una mano",
         "pt-BR": "Troque apps com uma mão",
         "de": "Einhand-App-Wechsel per Geste",
-        "fr": "Changer d'app à une main"
+        "fr": "Changer d'app à une main",
+        "ru": "Переключение приложений жестом одной руки",
+        "hi": "एक हाथ के जेस्चर से ऐप बदलें",
+        "id": "Ganti aplikasi satu tangan dari tepi",
+        "vi": "Chuyển ứng dụng nhanh bằng một tay",
+        "th": "สลับแอปด้วยท่าทางขอบจอมือเดียว",
+        "it": "Cambia app con un gesto a una mano",
+        "tr": "Tek elle kenar hareketiyle uygulama değiştir",
+        "ar": "تبديل التطبيقات بإيماءة بيد واحدة"
       }
     },
     {
@@ -132,7 +196,15 @@
         "es": "DxVoice Dictado",
         "pt-BR": "DxVoice Ditado",
         "de": "DxVoice Spracheingabe",
-        "fr": "DxVoice Saisie vocale"
+        "fr": "DxVoice Saisie vocale",
+        "ru": "DxVoice Голосовой ввод",
+        "hi": "DxVoice वॉइस टाइपिंग",
+        "id": "DxVoice Ketik Suara",
+        "vi": "DxVoice Nhập giọng nói",
+        "th": "DxVoice พิมพ์ด้วยเสียง",
+        "it": "DxVoice Dettatura",
+        "tr": "DxVoice Sesli Yazma",
+        "ar": "الكتابة الصوتية DxVoice"
       },
       "taglines": {
         "en": "Live voice typing & auto punctuation",
@@ -144,7 +216,15 @@
         "es": "Dictado en vivo y puntuación auto",
         "pt-BR": "Voz ao vivo e pontuação auto",
         "de": "Live-Diktat & Satzzeichen",
-        "fr": "Dictée en direct et ponctuation"
+        "fr": "Dictée en direct et ponctuation",
+        "ru": "Мгновенный голосовой ввод и пунктуация",
+        "hi": "लाइव वॉइस टाइपिंग और ऑटो विराम चिह्न",
+        "id": "Ketik suara langsung & tanda baca otomatis",
+        "vi": "Nhập giọng nói trực tiếp & tự ngắt câu",
+        "th": "พิมพ์เสียงสดพร้อมเว้นวรรคอัตโนมัติ",
+        "it": "Dettatura dal vivo e punteggiatura auto",
+        "tr": "Canlı sesli yazma ve otomatik noktalama",
+        "ar": "إملاء صوتي فوري وترقيم تلقائي"
       }
     },
     {
@@ -161,7 +241,15 @@
         "es": "CallMusicGuard",
         "pt-BR": "CallMusicGuard",
         "de": "CallMusicGuard",
-        "fr": "CallMusicGuard"
+        "fr": "CallMusicGuard",
+        "ru": "CallMusicGuard",
+        "hi": "CallMusicGuard",
+        "id": "CallMusicGuard",
+        "vi": "CallMusicGuard",
+        "th": "CallMusicGuard",
+        "it": "CallMusicGuard",
+        "tr": "CallMusicGuard",
+        "ar": "CallMusicGuard"
       },
       "taglines": {
         "en": "Auto-pause music on incoming calls",
@@ -173,7 +261,15 @@
         "es": "Pausa la música al recibir llamadas",
         "pt-BR": "Pausa música ao receber chamadas",
         "de": "Musik bei Anrufen pausieren",
-        "fr": "Pause musique lors d'un appel"
+        "fr": "Pause musique lors d'un appel",
+        "ru": "Автопауза музыки при входящем звонке",
+        "hi": "कॉल आने पर संगीत अपने-आप रोकें",
+        "id": "Jeda musik otomatis saat panggilan masuk",
+        "vi": "Tự tạm dừng nhạc khi có cuộc gọi đến",
+        "th": "หยุดเพลงอัตโนมัติเมื่อมีสายเข้า",
+        "it": "Mette in pausa la musica alle chiamate",
+        "tr": "Gelen aramalarda müziği otomatik duraklat",
+        "ar": "إيقاف الموسيقى تلقائيًا عند ورود مكالمة"
       }
     },
     {
@@ -190,7 +286,15 @@
         "es": "DX Calendario",
         "pt-BR": "DX Calendário",
         "de": "DX Kalender",
-        "fr": "DX Calendrier"
+        "fr": "DX Calendrier",
+        "ru": "DX Календарь",
+        "hi": "DX कैलेंडर",
+        "id": "DX Kalender",
+        "vi": "Lịch DX",
+        "th": "ปฏิทิน DX",
+        "it": "DX Calendario",
+        "tr": "DX Takvim",
+        "ar": "تقويم DX"
       },
       "taglines": {
         "en": "Shift calendar, alarms & week widget",
@@ -202,7 +306,60 @@
         "es": "Turnos, alarmas y widget semanal",
         "pt-BR": "Escalas, alarmes e widget semanal",
         "de": "Schichtkalender, Wecker & Widget",
-        "fr": "Planning, alarmes et widget"
+        "fr": "Planning, alarmes et widget",
+        "ru": "График смен, будильники и виджет недели",
+        "hi": "शिफ्ट कैलेंडर, अलार्म और सप्ताह विजेट",
+        "id": "Kalender shift, alarm & widget mingguan",
+        "vi": "Lịch ca làm, báo thức và tiện ích tuần",
+        "th": "ปฏิทินกะงาน นาฬิกาปลุก และวิดเจ็ตสัปดาห์",
+        "it": "Calendario turni, sveglie e widget",
+        "tr": "Vardiya takvimi, alarmlar ve hafta widget'ı",
+        "ar": "تقويم الورديات والمنبّهات وأداة الأسبوع"
+      }
+    },
+    {
+      "id": "com.dx.codecmaster",
+      "iconKey": "",
+      "url": "https://play.google.com/store/apps/details?id=com.dx.codecmaster",
+      "titles": {
+        "en": "DX Bluetooth Codec · XPAN",
+        "zh-TW": "DX 藍牙編碼 XPAN Wi-Fi PCM偵測",
+        "zh-HK": "DX 藍牙編碼 XPAN Wi-Fi PCM偵測",
+        "zh-CN": "DX 蓝牙编码 XPAN Wi-Fi PCM检测",
+        "ja": "DX Bluetoothコーデック・XPAN",
+        "ko": "DX 블루투스 코덱 XPAN Wi-Fi PCM 감지",
+        "es": "DX Códec Bluetooth · XPAN",
+        "pt-BR": "DX Codec Bluetooth · XPAN",
+        "de": "DX Bluetooth-Codec · XPAN",
+        "fr": "DX Codec Bluetooth · XPAN",
+        "ru": "DX Bluetooth-кодек · XPAN",
+        "hi": "DX Bluetooth कोडेक · XPAN",
+        "id": "DX Codec Bluetooth · XPAN",
+        "vi": "DX Codec Bluetooth · XPAN",
+        "th": "DX โคเดก Bluetooth · XPAN",
+        "it": "DX Codec Bluetooth · XPAN",
+        "tr": "DX Bluetooth Kodek · XPAN",
+        "ar": "DX ترميز Bluetooth · XPAN"
+      },
+      "taglines": {
+        "en": "Wi-Fi monitor for vivo TWS 5 Pro, BT codec switch, XPAN & Samsung SSC",
+        "zh-TW": "相容 vivo TWS 5 Pro 的 Wi-Fi 狀態監測，支援藍牙編碼切換、XPAN 與三星 SSC 檢視",
+        "zh-HK": "相容 vivo TWS 5 Pro 的 Wi-Fi 狀態監測，支援藍牙編碼切換、XPAN 與三星 SSC 檢視",
+        "zh-CN": "兼容 vivo TWS 5 Pro 的 Wi-Fi 状态监测，支持蓝牙编码切换、XPAN 与三星 SSC 查看",
+        "ja": "vivo TWS 5 Pro対応Wi-Fi監視、BTコーデック切替、XPAN・Samsung SSC確認",
+        "ko": "vivo TWS 5 Pro 호환 Wi-Fi 모니터링, BT 코덱 전환, XPAN 및 삼성 SSC 확인",
+        "es": "Monitor Wi-Fi para vivo TWS 5 Pro, cambio códec BT, XPAN y Samsung SSC",
+        "pt-BR": "Monitor Wi-Fi para vivo TWS 5 Pro, troca codec BT, XPAN e Samsung SSC",
+        "de": "Wi-Fi-Monitor für vivo TWS 5 Pro, BT-Codec-Wechsel, XPAN & Samsung SSC",
+        "fr": "Moniteur Wi-Fi vivo TWS 5 Pro, choix codec BT, XPAN et Samsung SSC",
+        "ru": "Wi-Fi монитор vivo TWS 5 Pro, выбор BT-кодека, XPAN и Samsung SSC",
+        "hi": "vivo TWS 5 Pro Wi-Fi मॉनिटर, BT कोडेक स्विच, XPAN और Samsung SSC",
+        "id": "Monitor Wi-Fi vivo TWS 5 Pro, ganti codec BT, XPAN & Samsung SSC",
+        "vi": "Giám sát Wi-Fi vivo TWS 5 Pro, đổi codec BT, XPAN & Samsung SSC",
+        "th": "ตรวจ Wi-Fi vivo TWS 5 Pro, สลับโคเดก BT, XPAN และ Samsung SSC",
+        "it": "Monitor Wi-Fi vivo TWS 5 Pro, cambio codec BT, XPAN e Samsung SSC",
+        "tr": "vivo TWS 5 Pro Wi-Fi izleme, BT kodek seçimi, XPAN ve Samsung SSC",
+        "ar": "مراقبة Wi-Fi لـ vivo TWS 5 Pro وتبديل ترميز BT وXPAN وSamsung SSC"
       }
     }
   ]
